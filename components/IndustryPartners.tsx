@@ -11,7 +11,7 @@ const PARTNERS = [
     },
     {
         name: 'Prime Pak Group',
-        logo: '/PrimePak.png',
+        logo: '/prime-pak-logo-v2.png',
         url: 'https://primepakltd.com/',
         description: 'Global sustainable packaging & materials supplier delivering eco-friendly packaging technologies.',
         category: 'Global Partner',
